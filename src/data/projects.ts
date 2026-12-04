@@ -131,6 +131,27 @@ export const projects: Project[] = [
     demoUrl: 'https://heoseongbin.github.io/LogScope-Studio/',
   },
   {
+    id: 'personal-7',
+    type: 'personal',
+    title: 'HookScope',
+    status: 'Published',
+    summary: 'Webhook 요청의 수신·분석·실시간 모니터링과 자체 Endpoint 재전송을 지원하는 개발 콘솔',
+    description: '실제 HTTP 요청을 받아 PostgreSQL에 저장하고 헤더·쿼리·본문과 응답 설정을 확인하는 Webhook 테스트 플랫폼입니다. 수신 원문 바이트와 파싱 결과를 분리하고, Socket.IO 알림 이후 REST 재조회로 화면을 갱신합니다. BullMQ Worker의 자체 Endpoint 재전송, 시도 이력·통계, 사용자 키·소유권과 보관 정책을 제공합니다. Docker Compose로 로컬 실행하며, 임의 외부 URL 재전송이나 공개 운영 서비스는 제공하지 않습니다.',
+    techStack: ['React', 'TypeScript', 'Vite', 'Node.js', 'Express', 'PostgreSQL', 'Drizzle ORM', 'Socket.IO', 'BullMQ', 'Redis', 'Zod', 'Pino', 'Docker Compose', 'Vitest', 'Supertest', 'Playwright'],
+    responsibilities: [],
+    highlights: [
+      '고유 Webhook 수신 URL과 관리 키 분리, HTTP 메서드별 수신과 PostgreSQL 영속 저장',
+      'Raw Body 바이트·중복 헤더·쿼리 보존, JSON·Text·Form 분석과 인증 헤더 마스킹',
+      'Endpoint별 Socket.IO 인증 Room, 식별자 알림 후 REST 갱신과 재연결·다중 탭 동기화',
+      '키워드·메서드·상태·기간 필터와 요청 상세·원본 다운로드, 응답 Status·Header·Body·지연 설정',
+      '실제 HTTP Test Sender와 BullMQ Worker 기반 Internal Replay, 멱등 작업 생성·대기 취소·시도 이력 보존',
+      'Endpoint별 통계·시간별 차트와 오류 분석, 예정 응답과 실제 클라이언트 수신 완료를 구분',
+      '사용자 키·Endpoint 소유권, 만료·수신·보관 한도와 감사 이력 및 정리 정책',
+      'Vitest·Supertest, 실제 HTTP·Socket 테스트와 Compose smoke·Playwright 검증 구성',
+    ],
+    githubUrl: 'https://github.com/HeoSeongbin/HookScope',
+  },
+  {
     id: 'team-1',
     hidden: false, // true로 바꾸면 카드와 필터 개수에서 제외됩니다.
     type: 'team',

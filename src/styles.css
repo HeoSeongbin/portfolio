@@ -117,3 +117,6 @@ body:has(dialog[open]){overflow:hidden}
 .project-card-personal-6 .project-art{background:linear-gradient(135deg,#e2eee4,#f3f9f4 65%,#d6e8da)}
 .project-card-personal-6 .art-symbol,.project-card-personal-6 .art-caption{color:#5a9168}
 @media(max-width:480px){.carousel-controls{gap:8px}.carousel-dots button{width:24px}.carousel-dots button:after{left:9px}.carousel-dots button[aria-current]:after{left:3px}}
+.project-card-personal-7 .project-art{background:linear-gradient(135deg,#eee2f3,#faf3fc 65%,#e7d6ef)}
+.project-card-personal-7 .art-symbol,.project-card-personal-7 .art-caption{color:#9863ac}
+@media(max-width:480px){.carousel-controls{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;padding:0 10px;gap:8px}.carousel-dots{min-width:0;justify-content:center}.carousel-dots button{flex:1;min-width:0;max-width:30px}.carousel-dots button:after{left:calc(50% - 3px)}.carousel-dots button[aria-current]:after{left:calc(50% - 9px)}}
