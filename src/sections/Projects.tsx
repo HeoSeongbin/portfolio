@@ -35,7 +35,7 @@ export default function Projects() {
     dialog.current?.showModal();
   };
 
-  return <Section id="projects" number="03" title="직접 만들고, 구현한 프로젝트" description="개인 프로젝트와 팀 프로젝트의 구현 내용과 기술적 선택을 기록합니다.">
+  return <Section id="projects" number="04" title="직접 만들고, 구현한 프로젝트" description="개인 프로젝트와 팀 프로젝트의 구현 내용과 기술적 선택을 기록합니다.">
     <div className="filters" role="group" aria-label="프로젝트 유형 필터">
       {filters.map(type => <button key={type} aria-pressed={effectiveFilter === type} onClick={() => { setActiveIndex(0); setFilter(type); }}>
         {type === 'all' ? 'All' : type === 'personal' ? 'Personal' : 'Team'}

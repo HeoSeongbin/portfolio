@@ -10,8 +10,8 @@
 | --- | --- |
 | About | 서비스 전체 흐름을 이해하며 개발하는 방식 |
 | Experience | 인콤(주) 근무 기간(2023.08–2026.08)의 구축·고도화·연동 경험 |
-| Projects | 공개 개인 프로젝트 7개와 개발 진행 중인 태권도 채용 플랫폼 팀 프로젝트 |
 | Troubleshooting | 문제·분석·판단·해결·검증 순서의 운영 장애 대응 사례 |
+| Projects | 공개 개인 프로젝트 7개와 개발 진행 중인 태권도 채용 플랫폼 팀 프로젝트 |
 | Skills | 실제 사용 맥락에 따른 기술 분류 |
 | Development Approach | Build · Understand · Solve · Improve |
 | Contact | 이메일·GitHub 링크 영역 |
